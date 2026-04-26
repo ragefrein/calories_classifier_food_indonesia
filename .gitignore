@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model / training files
+*.pt
+*.pth
+*.h5
+
+# Dataset (opsional, biasanya besar)
+data/
+datasets/
+
+# OS files
+.DS_Store
+Thumbs.db
